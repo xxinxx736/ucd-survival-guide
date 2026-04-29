@@ -70,7 +70,6 @@ Always double-check important information with UC Davis official sources.
 
 ---
 
-## 🌍 Community (coming soon)
+## 🌍 Community
 
 - Discord server: https://discord.gg/eTBCTUkxQ
-- Social updates: TBD
